@@ -1,0 +1,26 @@
+Date,Product,Category,Quantity,Price,Stock
+2026-01-01,Tomato Seeds,Agriculture,20,50,100
+2026-01-03,Fertilizer,Agriculture,15,250,80
+2026-01-05,Pesticide,Agriculture,10,300,40
+2026-01-07,Water Pump,Equipment,2,4500,10
+2026-01-10,Spray Bottle,Equipment,8,350,25
+2026-02-01,Tomato Seeds,Agriculture,25,50,85
+2026-02-03,Fertilizer,Agriculture,18,250,65
+2026-02-06,Pesticide,Agriculture,12,300,30
+2026-02-08,Water Pump,Equipment,3,4500,8
+2026-02-12,Spray Bottle,Equipment,9,350,18
+2026-03-01,Tomato Seeds,Agriculture,30,50,70
+2026-03-04,Fertilizer,Agriculture,22,250,50
+2026-03-06,Pesticide,Agriculture,15,300,22
+2026-03-09,Water Pump,Equipment,4,4500,6
+2026-03-14,Spray Bottle,Equipment,12,350,14
+2026-04-01,Tomato Seeds,Agriculture,35,50,55
+2026-04-03,Fertilizer,Agriculture,28,250,35
+2026-04-07,Pesticide,Agriculture,18,300,15
+2026-04-10,Water Pump,Equipment,5,4500,4
+2026-04-15,Spray Bottle,Equipment,14,350,10
+2026-05-01,Tomato Seeds,Agriculture,40,50,35
+2026-05-03,Fertilizer,Agriculture,32,250,20
+2026-05-07,Pesticide,Agriculture,20,300,8
+2026-05-10,Water Pump,Equipment,6,4500,3
+2026-05-16,Spray Bottle,Equipment,16,350,6
